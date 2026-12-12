@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تورینو | torinoshop.ir | فروشگاه ووکامرس و وردپرس</title>
+<meta name="description" content="تورینو؛ شهر گوشت و هایپرمارکت">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--red:#e31846;--ink:#252525;--muted:#777;--line:#eee;--soft:#f7f7f8;--pink:#fff1f4}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:auto;padding:0 22px}
+.topline{font-size:12px;color:#666;border-bottom:1px solid var(--line);padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.header{position:sticky;top:0;background:#fff;z-index:20;border-bottom:1px solid var(--line)}.headrow{display:flex;align-items:center;gap:13px;padding:13px 0}
+.menuBtn,.headBtn{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 13px;color:#333}
+.logo{font-size:27px;font-weight:900;color:var(--red);letter-spacing:.5px;white-space:nowrap}.logo small{display:block;color:#777;font-size:10px;letter-spacing:0;font-weight:500;margin-top:-5px}
+.search{display:flex;flex:1;background:#f7f7f8;border:1px solid #eee;border-radius:28px;overflow:hidden}.search input{border:0;background:transparent;padding:12px 18px;outline:0;flex:1;min-width:80px}.search button{border:0;background:var(--red);color:white;padding:0 20px;font-weight:700}
+.headBtn{white-space:nowrap}.cartcount{background:var(--red);color:white;border-radius:20px;padding:1px 7px;font-size:11px}
+.quickcats{display:flex;gap:9px;overflow:auto;padding:0 0 12px;white-space:nowrap;scrollbar-width:none}.quickcats a{border:1px solid #eee;border-radius:22px;padding:7px 15px;font-size:12px;background:#fff}.quickcats a:hover{border-color:var(--red);color:var(--red)}
+.hero{margin:18px auto 22px;min-height:290px;border-radius:22px;overflow:hidden;background:linear-gradient(90deg,rgba(20,20,20,.78),rgba(20,20,20,.08)),url('https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center;color:#fff}.heroContent{padding:38px;max-width:600px}.hero h1{font-size:clamp(25px,4vw,43px);line-height:1.5;margin:8px 0}.hero p{line-height:2;color:#eee}.primary{border:0;border-radius:11px;background:var(--red);color:#fff;padding:11px 18px;font-weight:700}
+.section{margin:30px auto}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.sectionhead h2{font-size:20px;margin:0}.sectionhead a{font-size:12px;color:var(--red)}
+.catgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cat{background:#f7f7f8;border-radius:16px;padding:15px 8px;text-align:center;border:1px solid transparent}.cat:hover{border-color:#f5b5c5;background:#fff}.cat .emoji{font-size:29px;display:block;margin-bottom:7px}.cat b{font-size:12px}
+.newsbar{background:#fff7e9;border-radius:13px;padding:13px 17px;display:flex;align-items:center;gap:12px;font-size:13px;margin:24px 0}.newsbar strong{color:#9a6513}.newsbar span{flex:1}
+.promo{border:1px solid #f4dce2;border-radius:20px;padding:18px;background:linear-gradient(180deg,#fff1f4,#fff 40%)}.promoHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.promoHead h2{margin:0;color:var(--red);font-size:22px}.percent{font-size:25px;color:var(--red);font-weight:900}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.toolbar select,.toolbar input{border:1px solid #e8e8e8;background:#fff;border-radius:10px;padding:9px 12px;color:#555}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.product{border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff;position:relative}.pimg{height:170px;background:#f5f5f5;position:relative}.pimg img{width:100%;height:100%;object-fit:cover}.discount{position:absolute;top:10px;right:10px;background:var(--red);color:#fff;border-radius:20px;padding:4px 8px;font-size:11px}.coupon{position:absolute;top:10px;left:10px;background:#fff4d8;color:#8a5a00;border:1px solid #f0d99b;border-radius:20px;padding:4px 8px;font-size:10px}.pbody{padding:12px}.pbody h3{font-size:13px;line-height:1.8;margin:0 0 5px;min-height:46px}.unit{font-size:11px;color:var(--muted)}.price{font-weight:800;margin:9px 0;color:#222;font-size:14px}.old{color:#999;text-decoration:line-through;font-size:11px;margin-left:7px}.pfoot{display:flex;justify-content:space-between;align-items:center;gap:7px}.add{background:var(--red);border:0;color:white;border-radius:9px;padding:8px 11px;font-size:11px}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.benefit{background:#f8f8f8;border-radius:13px;padding:15px;display:flex;gap:9px;align-items:center;font-size:12px}.benefit small{display:block;color:#888;margin-top:3px}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:14px}.branch{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:12px}.pin{background:var(--pink);color:var(--red);border-radius:10px;padding:10px;height:max-content}.branch h3{margin:0 0 7px;font-size:15px}.branch p{margin:4px 0;color:#666;font-size:12px;line-height:1.9}
+.support{background:#fafafa;border:1px solid #eee;border-radius:16px;padding:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.support p{font-size:13px;color:#666;margin:5px 0}
+.footer{margin-top:40px;background:#fff;border-top:1px solid #eee;padding:28px 0}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:22px}.footer p,.footer a{font-size:12px;color:#666;line-height:2}.footer h3{font-size:14px}.social{color:var(--red)!important;font-weight:700}.trust{border:1px dashed #bbb;border-radius:12px;padding:12px;text-align:center;font-size:11px;color:#777;max-width:180px}.copy{border-top:1px solid #eee;margin-top:18px;padding-top:12px;color:#999;font-size:11px}
+.drawerbg,.modalbg{display:none;position:fixed;inset:0;background:#0007;z-index:40}.drawer{position:absolute;right:0;top:0;height:100%;width:min(360px,88vw);background:#fff;padding:20px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px}.drawer a{display:block;padding:13px 4px;border-bottom:1px solid #f2f2f2;font-size:13px}.close{border:0;background:#f2f2f2;border-radius:9px;padding:8px 12px}
+.cartpanel{position:fixed;left:15px;bottom:15px;z-index:30;background:#fff;border:1px solid #eee;box-shadow:0 8px 30px #0002;border-radius:15px;padding:14px;display:none;max-width:360px;width:calc(100% - 30px);max-height:70vh;overflow:auto}.cartpanel.show{display:block}.cartline{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:11px;padding:8px 0;border-bottom:1px solid #eee}.cartline button{border:1px solid #ddd;background:#fff;border-radius:6px;padding:2px 7px}.carttotal{font-weight:800;margin:12px 0;color:var(--red)}
+.modalbg{align-items:center;justify-content:center}.modal{background:#fff;border-radius:17px;padding:20px;width:min(480px,92vw);max-height:90vh;overflow:auto}.modal h3{margin-top:0}.modal input,.modal textarea,.modal select{width:100%;padding:11px;border:1px solid #ddd;border-radius:9px;margin:6px 0 12px}.modal label{font-size:12px;color:#555}.modal .hint{font-size:11px;color:#777;line-height:1.8}
+
+.brandstack{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:86px}.brandstack .logo{font-size:25px}.brandstack .menuBtn{padding:5px 12px;font-size:12px}
+.catgrid{grid-template-columns:repeat(4,1fr)}.cat{padding:8px;overflow:hidden}.cat img{width:100%;height:92px;object-fit:cover;border-radius:11px;display:block;margin-bottom:8px}.cat b{font-size:12px}
+.drawerToggle{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:right;padding:13px 4px;border:0;border-bottom:1px solid #f2f2f2;background:#fff;font-size:13px;color:#252525}.submenu{display:none;background:#fafafa;padding:0 15px}.submenu.open{display:block}.submenu a{padding:10px 4px;font-size:12px}
+.bottomnav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:25;background:#fff;border:1px solid #eee;box-shadow:0 2px 20px #0002;border-radius:28px;display:flex;justify-content:space-around;width:min(430px,94vw);padding:8px 10px}.bottomnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:20px;color:#333;min-width:75px}.bottomnav small{font-size:10px}.footer{padding-bottom:90px}
+body{padding-bottom:72px}
+
+@media(max-width:850px){.catgrid{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}.headrow{flex-wrap:wrap}.search{order:4;flex-basis:100%}.logo{font-size:23px}.hero{min-height:260px}.footgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{padding:0 13px}.topline{font-size:10px}.headrow{gap:7px}.headBtn{padding:9px}.logo{font-size:20px}.logo small{font-size:9px}.hero{margin-top:12px;min-height:245px}.heroContent{padding:20px}.hero p{font-size:12px}.sectionhead h2{font-size:17px}.catgrid{gap:7px}.cat{padding:12px 4px}.cat .emoji{font-size:25px}.cat b{font-size:10px}.products{gap:8px}.pimg{height:125px}.pbody{padding:9px}.pbody h3{font-size:11px}.price{font-size:12px}.add{padding:7px 8px}.branches{grid-template-columns:1fr}.benefits{gap:7px}.benefit{padding:10px;font-size:10px}.footgrid{grid-template-columns:1fr}.promo{padding:12px}}
+
+.shortcut-row{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0 24px}
+.shortcut{background:#fff;border:1px solid #eee;border-radius:15px;padding:12px 6px;text-align:center;font-size:12px}
+.shortcut .sicon{display:block;font-size:26px;margin-bottom:5px}
+.noticebar{display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,#fff8e9,#fff1d2);border-radius:13px;padding:13px 16px;margin:22px 0;font-size:13px}
+.noticebar b{color:#8b5a13}
+.admin-area{border:1px solid #e8e8e8;border-radius:18px;padding:18px;background:#fbfbfc;margin:28px 0}
+.admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.admin-card{background:white;border:1px solid #eee;border-radius:13px;padding:13px}
+.admin-card strong{display:block;font-size:13px;margin-bottom:5px}
+.admin-card small{color:#777;line-height:1.8}
+.admin-card .state{display:inline-block;margin-top:8px;padding:4px 8px;border-radius:20px;background:#fff3dc;color:#8b5a13;font-size:10px}
+.admin-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.admin-actions button{border:1px solid #ddd;background:#fff;border-radius:9px;padding:8px 11px;font-size:11px;cursor:pointer}
+.admin-table{width:100%;border-collapse:collapse;font-size:11px;background:#fff}
+.admin-table th,.admin-table td{padding:9px;border-bottom:1px solid #eee;text-align:right}
+.admin-table-wrap{overflow:auto;border:1px solid #eee;border-radius:12px}
+@media(max-width:700px){.shortcut-row{grid-template-columns:repeat(5,minmax(65px,1fr));overflow:auto}.admin-grid{grid-template-columns:1fr 1fr}.admin-area{padding:12px}}
+@media(max-width:460px){.admin-grid{grid-template-columns:1fr}.noticebar{font-size:11px}}
+
+
+/* Torino requested clean layout */
+.topline{display:none}
+.logo{font-size:38px!important;letter-spacing:1px}
+.logo small{display:none}
+.headrow{gap:12px}
+.search{min-width:0}
+.search input{font-size:13px}
+.search button{display:none}
+.locationBtn{border:1px solid #eee;background:#fff;border-radius:12px;padding:10px 12px;font-size:21px;line-height:1}
+.quickcats{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;padding:0 0 12px;scrollbar-width:none}
+.quickcats a{flex:0 0 auto;border-radius:9px;padding:8px 14px;font-size:12px}
+.topActions{display:flex;gap:8px;align-items:center;margin:10px 0 0}
+.topAction{border:1px solid #eee;border-radius:9px;padding:7px 12px;font-size:11px;background:#fff}
+.hero{margin:12px auto 16px;min-height:255px}
+.heroContent{padding:24px}
+.heroContent>span,.heroContent h1,.heroContent p{display:none}
+.heroContent .primary{font-size:12px;padding:9px 14px}
+.heroContent:after{content:'تورینو';display:block;font-size:28px;font-weight:900;color:#fff;margin-top:8px}
+.shortcut-row,.noticebar,.newsbar,.promo,.benefits,.branches,.admin-area,.support{display:none!important}
+.sectionhead{margin-bottom:10px}
+.sectionhead h2{font-size:17px}
+#shop .sectionhead{display:none}
+.toolbar{display:none}
+.products{display:flex;gap:11px;overflow-x:auto;scroll-behavior:smooth;padding:3px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.product{flex:0 0 220px;scroll-snap-align:start}
+.pimg{height:150px}
+.discount,.coupon{font-size:8px;padding:2px 5px;top:6px}
+.discount{right:6px}.coupon{left:6px}
+.productRailHead{display:flex;align-items:center;justify-content:space-between;margin:18px 0 8px}
+.railControls{display:flex;gap:6px;direction:ltr}
+.railControls button{width:30px;height:30px;border:1px solid #eee;border-radius:50%;background:#fff;font-size:18px}
+.categoryStrip{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;padding:8px 0 12px;scrollbar-width:none}
+.categoryStrip a{flex:0 0 auto;border:1px solid #eee;border-radius:20px;padding:7px 12px;font-size:11px}
+.categoryStrip a.active{background:#e31846;color:#fff;border-color:#e31846}
+#reviews{border-top:1px solid #eee;padding-top:20px}
+.reviewForm{display:grid;grid-template-columns:1fr 2fr auto;gap:8px}
+.reviewForm input,.reviewForm textarea{min-width:0;border:1px solid #e8e8e8;border-radius:9px;padding:10px;font:inherit;font-size:12px}
+.reviewForm textarea{height:42px;resize:vertical}
+.reviewForm button{border:0;border-radius:9px;background:var(--red);color:white;padding:8px 13px}
+.reviewList{display:grid;gap:8px;margin-top:12px}.reviewItem{border:1px solid #eee;border-radius:10px;padding:10px;font-size:12px}
+.footer{background:#fafafa;margin-top:24px;padding:24px 0 95px}
+.footgrid{grid-template-columns:1fr 1fr;gap:24px}
+.footer h3{margin:0 0 9px;color:#222}
+.footer p{margin:5px 0}
+.footer .quickAccess a,.footer .aboutLinks a{display:block;padding:3px 0}
+.footer details{margin:7px 0;font-size:12px;color:#555}
+.footer summary{cursor:pointer;color:#333;font-weight:600}
+.footer .trust{margin-top:12px}
+.bottomnav a{font-weight:800;font-size:23px}.bottomnav small{font-weight:800;font-size:11px}
+@media(max-width:600px){.wrap{padding:0 12px}.headrow{gap:7px;flex-wrap:nowrap}.brandstack{min-width:70px}.logo{font-size:31px!important}.brandstack .menuBtn{font-size:11px;padding:5px 9px}.headBtn{font-size:0;padding:9px}.headBtn .cartcount{font-size:11px}.locationBtn{padding:8px;font-size:18px}.search input{padding:10px 11px;font-size:11px}.hero{min-height:190px;border-radius:14px}.heroContent:after{font-size:23px}.product{flex-basis:165px}.pimg{height:120px}.footgrid{grid-template-columns:1fr 1fr;gap:13px}.footer p,.footer a{font-size:10px;line-height:1.9}.reviewForm{grid-template-columns:1fr}.reviewForm textarea{height:65px}}
+
+/* v2 edits */
+.ic{display:block;flex:none}
+.header{border-bottom:1px solid #eee}
+.headrow{display:flex;align-items:center;gap:12px;padding:10px 0;flex-wrap:nowrap}
+.burger{border:1px solid #eee;background:#fff;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;color:#222;padding:0}
+.headrow .logo{font-size:30px!important;font-weight:900;color:var(--red)}
+.chips{display:flex;gap:7px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;flex:1;padding:2px 0}
+.chips a{flex:0 0 auto;display:flex;align-items:center;gap:6px;border:1px solid #eee;border-radius:9px;padding:7px 11px;font-size:12px;background:#fff;color:#333}
+.chips a .ic{color:var(--red)}
+.chips a:hover{border-color:var(--red);color:var(--red)}
+.searchrow{margin:14px 0 0}
+.searchrow .search{display:flex;align-items:center;background:#f7f7f8;border:1px solid #eee;border-radius:28px;padding:0 16px;gap:8px;color:#888}
+.searchrow .search input{border:0;background:transparent;padding:13px 4px;outline:0;flex:1;font-size:13px;min-width:0}
+.hero2{display:grid;grid-template-columns:1fr 1.15fr;border-radius:22px;overflow:hidden;background:#1f1f22;color:#fff;margin:14px 0 18px;min-height:300px}
+.hero2{height:360px}.hero2 img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.heroText{padding:30px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.heroText b{font-size:clamp(24px,3.4vw,38px);line-height:1.5}
+.heroText span{color:#ddd;font-size:13px;line-height:2}
+.heroText .primary{align-self:flex-start;font-size:13px}
+.categoryStrip a{display:inline-flex}
+.drawer{padding:0}
+.drawertop{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 0}
+.drawertop .logo{font-size:26px!important}
+.close{display:grid;place-items:center;width:36px;height:36px;padding:0}
+.tabs{display:flex;border-bottom:1px solid #eee;margin-top:8px}
+.tabs button{flex:1;border:0;background:#fff;padding:13px 4px;font-size:14px;color:#252525;border-bottom:2px solid transparent}
+.tabs button.on{color:var(--red);border-bottom-color:var(--red);font-weight:700}
+.panel{display:none}.panel.on{display:block}
+.drawer .panel a,.drawer .panel .row{display:flex;align-items:center;gap:12px;padding:15px 18px;border-bottom:1px solid #f2f2f2;font-size:14px;color:#252525;cursor:pointer}
+.drawer .panel a .ic{color:#444}
+.catrow{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:#fff;padding:15px 18px;border-bottom:1px solid #f2f2f2;font-size:14px;color:#252525;text-align:right}
+.catrow .plus{color:var(--red);font-size:22px;font-weight:700;line-height:1;width:26px;text-align:center}
+.sub{display:none;background:#fafafa}.sub.open{display:block}
+.drawer .sub a{padding:12px 32px;font-size:13px}
+.bottomnav{width:min(400px,92vw);padding:8px 8px;border-radius:30px;justify-content:space-between;gap:4px}
+.bottomnav a{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:22px;font-size:10px;color:#555;font-weight:700}
+.bottomnav a small{font-size:10px;font-weight:700}
+.bottomnav a.act{background:#1f1f22;color:#fff}
+.cartcount{position:absolute;top:0;right:22%;min-width:17px;text-align:center;background:var(--red);color:#fff;border-radius:20px;padding:0 5px;font-size:10px;line-height:17px}
+.cartpanel{bottom:92px}
+@media(max-width:700px){.headrow{flex-wrap:wrap}.headrow .chips{order:3;flex-basis:100%}.hero2{grid-template-columns:1fr;height:auto}.hero2 img{height:230px;order:-1;object-position:50% 25%}.heroText{padding:20px}}
+
+/* v3 edits */
+.brand{display:flex;flex-direction:column;line-height:1.1}
+.brand .domain{font-size:10px;color:#777;letter-spacing:.3px;font-weight:600;direction:ltr;text-align:right}
+.searchrow{display:flex;align-items:center;gap:10px}
+.searchrow .search{flex:1}
+.searchrow .search input{font-size:14px;font-weight:700;color:#222}
+.searchrow .search input::placeholder{color:var(--red);font-weight:700;opacity:1;font-family:Vazirmatn,Tahoma,sans-serif}
+.searchrow .search .ic{color:var(--red)}
+.bellBtn{position:relative;flex:none;width:46px;height:46px;border:1px solid #eee;background:#fff;border-radius:50%;display:grid;place-items:center;color:#333;padding:0}
+.bellBtn:after{content:'';position:absolute;top:11px;right:12px;width:8px;height:8px;border-radius:50%;background:var(--red);border:2px solid #fff;box-sizing:content-box}
+.hero2{position:relative}
+.hours{position:absolute;top:12px;left:12px;z-index:2;background:#000a;color:#fff;border-radius:12px;padding:7px 11px;font-size:11px;line-height:1.7;backdrop-filter:blur(4px)}
+.hours b{display:block;font-weight:700}
+.supportFab{position:fixed;left:14px;bottom:92px;z-index:26;width:58px;height:58px;border:0;border-radius:50%;background:linear-gradient(135deg,#7a4df5,#2b7fff);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px #2b7fff55;padding:0}
+.supportPop{display:none;position:fixed;left:14px;bottom:160px;z-index:27;background:#fff;border:1px solid #eee;border-radius:16px;box-shadow:0 10px 30px #0003;padding:14px;width:min(270px,86vw)}
+.supportPop.show{display:block}
+.supportPop b{display:block;margin-bottom:8px;font-size:14px}
+.supportPop a{display:flex;align-items:center;gap:8px;padding:10px 4px;border-top:1px solid #f0f0f0;font-size:15px;font-weight:700;direction:ltr;justify-content:flex-end;color:#252525}
+.supportPop small{display:block;color:#777;font-size:11px;margin-top:6px}
+.cartpanel{bottom:160px}
+.footer .quickAccess a,.footer .aboutLinks a{display:block;padding:5px 0}
+
+</style>
+</head>
+<body>
+<header class="header"><div class="wrap">
+ <div class="headrow">
+  <button class="burger" onclick="openDrawer('menu')" aria-label="باز کردن منو"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <div class="brand"><a class="logo" href="#home">TORINO</a><span class="domain">torinoshop.ir</span></div>
+  <nav class="chips" aria-label="دسترسی سریع">
+   <a href="#shop" onclick="setCat('')"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M10 20v-5h4v5"/></svg>هایپرمارکت</a>
+   <a href="#shop" onclick="setCat('')"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>محصولات</a>
+   <a href="#shop" onclick="showCoupon()"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>کالابرگ</a>
+   <a href="#shop" onclick="showDiscounts()"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg>تخفیفات</a>
+   <a href="#" onclick="alert('شرایط ارسال پس از تعیین سیاست ارسال فروشگاه اعلام می‌شود');return false"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6.5" cy="18" r="1.7"/><circle cx="16.5" cy="18" r="1.7"/></svg>ارسال</a>
+   <a href="#" onclick="alert('بخش سفارشات پس از اتصال پنل فروشگاه فعال می‌شود');return false"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 13l2 2 4-4"/></svg>سفارشات</a>
+  </nav>
+ </div>
+</div></header>
+<main class="wrap" id="home">
+ <div class="searchrow"><label class="search"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="search" placeholder="جستجو در تورینو" oninput="renderProducts()"></label><button class="bellBtn" onclick="alert('اعلان جدیدی ندارید')" aria-label="اعلان‌ها"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></button></div>
+ <section class="hero2"><div class="hours"><b>ساعت کاری: ۷:۳۰ تا ۲۲:۳۰</b><span id="openState"></span></div><div class="heroText"><b>شهر گوشت تورینو</b><span>هایپرمارکت گوشت، مرغ، ماهی و مواد غذایی</span><a class="primary" href="#shop">مشاهده محصولات</a></div><img src="torino-banner.jpg" alt="شهر گوشت تورینو"></section>
+ <section class="section" id="categories"><div class="productRailHead"><h2>دسته‌بندی</h2></div>
+  <nav class="categoryStrip" id="catStrip"></nav>
+ </section>
+ <section class="section" id="shop">
+  <div class="productRailHead"><h2>محصولات</h2><div class="railControls"><button type="button" onclick="scrollRail(-1)" aria-label="قبلی">‹</button><button type="button" onclick="scrollRail(1)" aria-label="بعدی">›</button></div></div>
+  <div class="products" id="products"></div>
+ </section>
+ <div id="news"></div>
+ <section class="section" id="reviews"><div class="sectionhead"><h2>دیدگاه مشتریان</h2></div>
+  <form class="reviewForm" onsubmit="addReview(event)"><input id="reviewName" placeholder="نام شما" required><textarea id="reviewText" placeholder="دیدگاه شما درباره خرید از تورینو" required></textarea><button type="submit">ثبت دیدگاه</button></form><div class="reviewList" id="reviewList"></div>
+ </section>
+</main>
+<footer class="footer" id="footerLocations"><div class="wrap"><div class="footgrid">
+ <div class="quickAccess"><h3>دسترسی سریع</h3>
+  <a href="#" onclick="alert('پرسش و پاسخ‌های متداول پس از راه‌اندازی اضافه می‌شود');return false">پرسش و پاسخ‌های متداول</a>
+  <a href="#" onclick="alert('بخش فروش سازمانی تورینو پس از راه‌اندازی فعال می‌شود');return false">فروش سازمانی تورینو</a>
+  <a href="#" onclick="alert('نصب اپلیکیشن پس از آماده‌شدن اپ فعال می‌شود');return false">نصب اپلیکیشن</a>
+  <a href="https://www.instagram.com/Torino_meat.city/" target="_blank" rel="noopener">اینستاگرام: Torino_meat.city</a>
+ </div>
+ <div class="aboutLinks"><h3>درباره تورینو</h3>
+  <a href="#" onclick="alert('شهر گوشت تورینو، هایپرمارکت گوشت، مرغ، ماهی و مواد غذایی در سیرجان');return false">درباره ما</a>
+  <a href="#" onclick="alert('شعبه اول و شعبه دوم در سیرجان');return false">فروشگاه‌ها</a>
+  <a href="#news">اخبار خرید</a>
+  <div class="trust">نماد الکترونیکی</div>
+ </div>
+ </div><div class="copy">© تورینو · torinoshop.ir · ساخته‌شده با وردپرس و ووکامرس</div></div></footer>
+
+<nav class="bottomnav">
+ <a href="#home" class="act"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><small>خانه</small></a>
+ <a href="#" onclick="openDrawer('cats');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><small>دسته‌بندی</small></a>
+ <a href="#" onclick="toggleCart();return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2l2-8H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg><small>سبد خرید</small><span class="cartcount" id="count">۰</span></a>
+ <a href="#" onclick="alert('بخش سفارشات پس از اتصال پنل فروشگاه فعال می‌شود');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 13l2 2 4-4"/></svg><small>سفارشات</small></a>
+</nav>
+<button class="supportFab" onclick="toggleSupport()" aria-label="پشتیبانی"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1.5-2 2-5 2"/></svg></button>
+<div class="supportPop" id="supportPop"><b>پشتیبانی تورینو</b><a href="tel:09133472400">09133472400</a><a href="tel:09029353195">09029353195</a><small>ساعت کاری: ۷:۳۰ تا ۲۲:۳۰</small></div>
+<div class="drawerbg" id="drawerbg" onclick="if(event.target===this)closeDrawer()"><aside class="drawer">
+ <div class="drawertop"><div class="logo">TORINO</div><button class="close" onclick="closeDrawer()" aria-label="بستن"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="tabs"><button id="tabmenu" class="on" onclick="openTab('menu')">منو</button><button id="tabcats" onclick="openTab('cats')">دسته‌بندی</button></div>
+ <div class="panel on" id="panelmenu">
+  <a href="#" onclick="closeDrawer();alert('حساب کاربری پس از راه‌اندازی بخش ورود و ثبت‌نام فعال می‌شود');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>حساب کاربری</a>
+  <a href="#shop" onclick="setCat('');closeDrawer()"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>محصولات</a>
+  <a href="#" onclick="closeDrawer();alert('بخش سفارشات پس از اتصال پنل فروشگاه فعال می‌شود');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 13l2 2 4-4"/></svg>سفارشات</a>
+  <a href="#" onclick="closeDrawer();toggleCart();return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2l2-8H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>سبد خرید</a>
+  <a href="#" onclick="closeDrawer();alert('بخش اپ مارکت در مرحله اتصال قرار دارد');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>اپ مارکت</a>
+  <a href="#" onclick="closeDrawer();alert('باشگاه مشتریان پس از راه‌اندازی فعال می‌شود');return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>باشگاه مشتریان</a>
+  <a href="#shop" onclick="showDiscounts();closeDrawer()"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.2"/><circle cx="17" cy="17" r="2.2"/></svg>تخفیفات</a>
+  <a href="#footerLocations" onclick="closeDrawer()"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>درباره ما</a>
+  <a href="#" onclick="closeDrawer();toggleSupport(true);return false"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1.5-2 2-5 2"/></svg>پشتیبانی</a>
+ </div>
+ <div class="panel" id="panelcats"></div>
+</aside></div>
+<div class="cartpanel" id="cartpanel"><div style="display:flex;justify-content:space-between;align-items:center"><b>سبد خرید</b><button class="close" onclick="toggleCart()">بستن</button></div><div id="cartitems"></div><div class="carttotal" id="carttotal"></div><button class="primary" style="width:100%" onclick="checkout()">ادامه و ثبت سفارش</button></div>
+<div class="modalbg" id="modalbg"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h3>ثبت سفارش</h3><button class="close" onclick="closeModal()">✕</button></div><label>نام و نام خانوادگی</label><input id="customer" placeholder="نام مشتری"><label>شماره تماس</label><input id="phone" placeholder="شماره موبایل"><label>آدرس تحویل</label><textarea id="address" rows="2" placeholder="آدرس کامل"></textarea><label>روش دریافت</label><select id="delivery"><option>هماهنگی با فروشگاه</option><option>تحویل حضوری از شعبه اول</option><option>تحویل حضوری از شعبه دوم</option><option>ارسال شهرستان (آزمایشی)</option></select><label>روش پرداخت</label><select id="payment"><option>پرداخت هنگام تحویل / هماهنگی</option><option>پرداخت اینترنتی (پس از راه‌اندازی درگاه)</option></select><label>توضیحات سفارش</label><textarea id="note" rows="2" placeholder="توضیحات دلخواه"></textarea><button class="primary" style="width:100%" onclick="finishOrder()">تأیید اطلاعات سفارش</button><div id="orderdone"></div></div></div>
+<script>
+const products=[
+{name:'بره شیر با دنبه',cat:'گوسفندی',price:1950000,img:'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=85',discount:true,coupon:true},
+{name:'ماهیچه گوسفندی',cat:'گوسفندی',price:2150000,img:'https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=700&q=85',discount:true},
+{name:'راسته گوسفندی',cat:'گوسفندی',price:2900000,img:'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=85'},
+{name:'فیله گوساله',cat:'گوساله',price:3000000,img:'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=85',discount:true},
+{name:'استیک ریبای',cat:'گوساله',price:2550000,img:'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=85',coupon:true},
+{name:'مرغ کامل سالیذ گرید A',cat:'مرغ',price:469500,img:'https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=700&q=85',discount:true},
+{name:'فیله مرغ',cat:'مرغ',price:979900,img:'https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=700&q=85'},
+{name:'ماهی شیر متوسط',cat:'ماهی',price:1390000,img:'https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=700&q=85',discount:true},
+{name:'میگو ببری',cat:'ماهی',price:2500000,img:'https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=700&q=85'},
+{name:'ران شتر',cat:'شتر',price:2400000,img:'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=85'},
+{name:'پنیر صبحانه',cat:'لبنیات',price:185000,img:'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=700&q=85',discount:true},
+{name:'عسل طبیعی',cat:'صبحانه',price:420000,img:'https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=700&q=85',coupon:true},
+{name:'مخلوط آجیل و خشکبار',cat:'خشکبار',price:690000,img:'https://images.unsplash.com/photo-1536591375667-f0a3c6c8c8d1?auto=format&fit=crop&w=700&q=85'},
+{name:'آبمیوه طبیعی',cat:'نوشیدنی',price:95000,img:'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=85'},
+{name:'شکلات و تنقلات',cat:'تنقلات',price:145000,img:'https://images.unsplash.com/photo-1548907040-4d42bfc8f6c2?auto=format&fit=crop&w=700&q=85'},
+{name:'تخم مرغ (شانه ۳۰ عددی)',cat:'پروتئینی',price:310000,img:'https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=700&q=85'},
+{name:'سیب زمینی',cat:'میوه',price:45000,img:'https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=700&q=85'},
+{name:'کنسرو تن ماهی',cat:'کنسرو',price:120000,img:'https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=700&q=85'},
+{name:'برنج ایرانی',cat:'خواربار',price:650000,img:'https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=700&q=85'},
+{name:'سبد بارشیک',cat:'بارشیک',price:560000,img:'https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=700&q=85',discount:true}
+];
+let cart={},activeCat=[],discountOnly=false,couponOnly=false;const fmt=n=>new Intl.NumberFormat('fa-IR').format(n)+' تومان';
+function card(p){let i=products.indexOf(p);return `<article class="product"><div class="pimg"><img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.style.opacity='.15'">${p.discount?'<span class="discount">شگفت‌انگیز</span>':''}${p.coupon?'<span class="coupon">کالابرگ</span>':''}</div><div class="pbody"><h3>${p.name}</h3><div class="unit">هر کیلو / بسته · ${p.cat}</div><div class="price">${fmt(p.price)}</div><div class="pfoot"><span class="unit">قیمت کالا</span><button class="add" onclick="addCart(${i})">افزودن +</button></div></div></article>`}
+function renderProducts(){let q=(document.getElementById('search').value||'').trim();let arr=products.filter(p=>(!q||p.name.includes(q)||p.cat.includes(q))&&(!activeCat.length||activeCat.includes(p.cat))&&(!discountOnly||p.discount)&&(!couponOnly||p.coupon));document.getElementById('products').innerHTML=arr.map(card).join('')||'<p>کالایی با این مشخصات پیدا نشد.</p>';document.querySelectorAll('#catStrip a').forEach(a=>a.classList.toggle('active',(a.dataset.k||'')===activeCat.join(',')&&!discountOnly&&!couponOnly))}
+function setCat(c){activeCat=c?c.split(','):[];discountOnly=false;couponOnly=false;renderProducts()}
+function showDiscounts(){activeCat=[];discountOnly=true;couponOnly=false;renderProducts()}
+function showCoupon(){activeCat=[];discountOnly=false;couponOnly=true;renderProducts()}
+function scrollRail(direction){document.getElementById('products').scrollBy({left:direction*240,behavior:'smooth'})}
+function addReview(e){e.preventDefault();const n=document.getElementById('reviewName').value.trim(),t=document.getElementById('reviewText').value.trim();if(!n||!t)return;const item=document.createElement('div');item.className='reviewItem';const b=document.createElement('b');b.textContent=n;const p=document.createElement('p');p.textContent=t;item.append(b,p);document.getElementById('reviewList').prepend(item);e.target.reset()}
+function addCart(i){cart[i]=(cart[i]||0)+1;updateCart();document.getElementById('cartpanel').classList.add('show')}
+function updateCart(){let n=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById('count').textContent=new Intl.NumberFormat('fa-IR').format(n);let keys=Object.keys(cart);document.getElementById('cartitems').innerHTML=keys.length?keys.map(k=>`<div class="cartline"><span>${products[k].name} × ${cart[k]}</span><b>${fmt(products[k].price*cart[k])}</b><button onclick="cart[${k}]=Math.max(0,cart[${k}]-1);if(!cart[${k}])delete cart[${k}];updateCart()">−</button><button onclick="cart[${k}]=(cart[${k}]||0)+1;updateCart()">+</button></div>`).join(''):'سبد خرید خالی است.';let total=keys.reduce((s,k)=>s+products[k].price*cart[k],0);document.getElementById('carttotal').textContent='جمع کل: '+fmt(total)}
+function toggleCart(){document.getElementById('cartpanel').classList.toggle('show');updateCart()}
+function demoCsvImport(input){
+ if(!input.files||!input.files[0]) return;
+ alert('فایل «'+input.files[0].name+'» انتخاب شد. ورود واقعی محصولات پس از اتصال پنل مدیریت انجام می‌شود.');
+ input.value='';
+}
+const cats=[
+{t:'گوشت گوسفند، گوساله و گاو',k:'گوسفندی,گوساله,شتر',sub:[['گوشت گوسفندی','گوسفندی'],['گوشت گوساله','گوساله'],['شتر و شترمرغ','شتر']]},
+{t:'مرغ و طیور',k:'مرغ'},
+{t:'ماهی و میگو',k:'ماهی'},
+{t:'مواد پروتئینی',k:'پروتئینی'},
+{t:'میوه و سبزیجات',k:'میوه'},
+{t:'لبنیات',k:'لبنیات,صبحانه'},
+{t:'نوشیدنی',k:'نوشیدنی'},
+{t:'تنقلات',k:'تنقلات,خشکبار'},
+{t:'کنسرو',k:'کنسرو'},
+{t:'خواربار، چاشنی و ادویه',k:'خواربار,بارشیک'}
+];
+function buildCats(){
+ document.getElementById('catStrip').innerHTML='<a href="#shop" data-k="" onclick="setCat(\'\')" class="active">همه</a>'+cats.map(c=>`<a href="#shop" data-k="${c.k}" onclick="setCat('${c.k}')">${c.t}</a>`).join('');
+ document.getElementById('panelcats').innerHTML=cats.map((c,i)=>`<button class="catrow" onclick="toggleSub(${i})"><span>${c.t}</span><span class="plus" id="plus${i}">+</span></button><div class="sub" id="sub${i}"><a href="#shop" onclick="setCat('${c.k}');closeDrawer()">مشاهده همه</a>${(c.sub||[]).map(x=>`<a href="#shop" onclick="setCat('${x[1]}');closeDrawer()">${x[0]}</a>`).join('')}</div>`).join('');
+}
+function toggleSub(i){let el=document.getElementById('sub'+i);el.classList.toggle('open');document.getElementById('plus'+i).textContent=el.classList.contains('open')?'−':'+'}
+function openTab(t){['menu','cats'].forEach(x=>{document.getElementById('panel'+x).classList.toggle('on',x===t);document.getElementById('tab'+x).classList.toggle('on',x===t)})}
+function openDrawer(t){openTab(t||'menu');document.getElementById('drawerbg').style.display='block'}function closeDrawer(){document.getElementById('drawerbg').style.display='none'}
+function checkout(){if(!Object.keys(cart).length){alert('سبد خرید خالی است');return}document.getElementById('modalbg').style.display='flex'}
+function closeModal(){document.getElementById('modalbg').style.display='none'}
+function finishOrder(){let name=document.getElementById('customer').value.trim(),phone=document.getElementById('phone').value.trim(),address=document.getElementById('address').value.trim();if(!name||!phone||!address){alert('نام، شماره تماس و آدرس را وارد کنید');return}document.getElementById('orderdone').innerHTML='<p style="color:#16845b;font-size:12px;line-height:1.9">اطلاعات سفارش تکمیل شد. برای فعال‌سازی ثبت واقعی سفارش، اتصال سایت به پنل فروشگاه و درگاه پرداخت لازم است.</p>';cart={};updateCart()}
+function toggleSupport(f){document.getElementById('supportPop').classList.toggle('show',f===true?true:undefined)}
+function updateOpen(){const t=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tehran'}));const m=t.getHours()*60+t.getMinutes();const o=m>=450&&m<1350;document.getElementById('openState').textContent=o?'🟢 باز است':'🔴 بسته است'}
+updateOpen();setInterval(updateOpen,60000);
+buildCats();renderProducts();updateCart();
+</script></body></html>
